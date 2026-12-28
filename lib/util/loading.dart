@@ -1,6 +1,6 @@
 import 'package:cross_platform_ui/cross_platform.dart';
 import 'package:cross_platform_ui/cross_platform_type.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Loading {
   Loading({this.status = true, this.loadingText, this.crossPlatformType});

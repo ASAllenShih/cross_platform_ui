@@ -5,8 +5,8 @@ import 'package:cross_platform_ui/method/method_widget.dart';
 import 'package:cross_platform_ui/ui/cupertino/ui_obstructing_preferred_size_widget.dart';
 import 'package:cross_platform_ui/ui/widget/ui_preferred_size_widget.dart';
 import 'package:cross_platform_ui/ui/widget/ui_widget.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CrossPlatformAppBar extends CrossPlatformUi<CrossPlatformAppBar>
     with

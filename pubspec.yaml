@@ -13,6 +13,7 @@ dependencies:
   asallenshih_flutter_util:
     git: https://github.com/ASAllenShih/asallenshih_flutter_util
   material_ui: ^1.14.0
+  cupertino_ui: ^1.1.8
 
 dev_dependencies:
   flutter_test:
