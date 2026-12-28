@@ -4,14 +4,15 @@ version: 0.0.2
 publish_to: 'none'
 
 environment:
-  sdk: ^3.9.2
-  flutter: ^3.35.4
+  sdk: ^3.14.0
+  flutter: ^3.50.4
 
 dependencies:
   flutter:
     sdk: flutter
   asallenshih_flutter_util:
     git: https://github.com/ASAllenShih/asallenshih_flutter_util
+  material_ui: ^1.14.0
 
 dev_dependencies:
   flutter_test:
